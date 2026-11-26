@@ -1,0 +1,12 @@
+build/
+.vs/
+*.vcxproj.user
+*.obj
+*.o
+*.exe
+*.pdb
+*.ilk
+Debug/
+Release/
+x64/
+.DS_Store
