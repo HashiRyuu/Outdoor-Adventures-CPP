@@ -1,6 +1,6 @@
 # Outdoor Adventures — C++ Hiking Reservation System
 
-Collaborative CS A250 (C++ 2), Fall 2024 final project by Stack Overflow Squad. Original attribution is retained in source headers.
+Collaborative C++ project developed by Stack Overflow Squad in Fall 2024. Original attribution is retained in source headers.
 
 A console application for browsing hikes and managing reservations using object-oriented C++, STL containers, custom linked data structures, dynamic memory and file I/O.
 
