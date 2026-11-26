@@ -1,0 +1,2 @@
+Sample Hiker 100
+Demo Member 200
